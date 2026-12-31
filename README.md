@@ -215,4 +215,4 @@ EXAMPLE
 ```
 
 _See code: [src/commands/data/connectors/wait.ts](https://github.com/heroku/heroku-cli-plugin-data-connectors/blob/v1.0.1/src/commands/data/connectors/wait.ts)_
-<!-- commandsstop -->
+<!-- commandsstop --> ...
